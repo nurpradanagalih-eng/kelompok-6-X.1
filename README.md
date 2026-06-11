@@ -1,1 +1,0 @@
-# kelompok-6-X.1
